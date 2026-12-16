@@ -64,7 +64,7 @@ Internship Provider: CodSoft
 
 Internship Domain: Artificial Intelligence
 
-Task Number: Task 4 – Recommendation System
+Task Number: Task 2 – Movie Recommendation System
 
 ## Author
 
