@@ -2,7 +2,7 @@
 # Movie Recommendation System
 
 ## Project Overview
-A content-based Movie Recommendation System developed using Python and Machine Learning as part of the CodSoft Artificial Intelligence Internship (Task 4).
+A content-based Movie Recommendation System developed using Python and Machine Learning as part of the CodSoft Artificial Intelligence Internship (Task 2).
 
 The application recommends movies similar to a user's selected movie by analysing genres and descriptions.
 
@@ -24,7 +24,7 @@ The application recommends movies similar to a user's selected movie by analysin
 
 ## Project Structure
 
-TASK_4_RECOMMENDATION_SYSTEM/
+TASK_2_RECOMMENDATION_SYSTEM/
 │
 ├── app.py
 ├── movies.csv
@@ -39,7 +39,7 @@ TASK_4_RECOMMENDATION_SYSTEM/
 
 2. Navigate to the project folder:
 
-   cd CODSOFT_TASKSNO/TASK_4_RECOMMENDATION_SYSTEM
+   cd CODSOFT_TASKSNO/TASK_2_RECOMMENDATION_SYSTEM
 
 3. Install the dependencies:
 
@@ -64,7 +64,7 @@ Internship Provider: CodSoft
 
 Internship Domain: Artificial Intelligence
 
-Task Number: Task 4 – Recommendation System
+Task Number: Task 2 – Recommendation System
 
 ## Author
 
