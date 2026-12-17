@@ -1,0 +1,5 @@
+dataset/
+trainer/
+output/
+__pycache__/
+*.pyc
